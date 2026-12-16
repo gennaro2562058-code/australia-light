@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gennaro2562058-code.github.io/australia-light/sitemap.xml
